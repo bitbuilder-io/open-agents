@@ -23,3 +23,4 @@ allowBuilds:
   cbor-extract: true
   esbuild: true
   sharp: true
+trustLockfile: true
